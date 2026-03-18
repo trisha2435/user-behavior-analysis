@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Data outputs (regenerate with generate_data.py + etl_pipeline.py)
+outputs/
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
